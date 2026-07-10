@@ -1,0 +1,1183 @@
+<!DOCTYPE html>  <html lang="en">  <head>  <meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>ORION | Cosmic Handcrafted Scent</title>  <meta name="description"  
+content="ORION creates handcrafted fragrances inspired by the elegance of the universe.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">  <link rel="preconnect"  
+href="https://fonts.gstatic.com"  
+crossorigin>  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"  
+rel="stylesheet">  <style>  
+  
+:root{  
+  
+--bg:#090909;  
+  
+--bg2:#111111;  
+  
+--gold:#c7a25c;  
+  
+--gold2:#8c6d35;  
+  
+--white:#f5f3ef;  
+  
+--gray:#9d9d9d;  
+  
+--line:rgba(255,255,255,.08);  
+  
+--glass:rgba(255,255,255,.03);  
+  
+}  
+  
+*{  
+  
+margin:0;  
+  
+padding:0;  
+  
+box-sizing:border-box;  
+  
+}  
+  
+html{  
+  
+scroll-behavior:smooth;  
+  
+}  
+  
+body{  
+  
+background:var(--bg);  
+  
+color:var(--white);  
+  
+font-family:Inter,sans-serif;  
+  
+overflow-x:hidden;  
+  
+}  
+  
+body::before{  
+  
+content:"";  
+  
+position:fixed;  
+  
+inset:0;  
+  
+pointer-events:none;  
+  
+opacity:.06;  
+  
+background-image:  
+  
+radial-gradient(circle at 20% 20%,white 1px,transparent 1px),  
+  
+radial-gradient(circle at 80% 60%,white 1px,transparent 1px),  
+  
+radial-gradient(circle at 70% 15%,white 1px,transparent 1px),  
+  
+radial-gradient(circle at 30% 80%,white 1px,transparent 1px);  
+  
+background-size:  
+  
+320px 320px,  
+  
+420px 420px,  
+  
+540px 540px,  
+  
+650px 650px;  
+  
+animation:starsMove 80s linear infinite;  
+  
+}  
+  
+body::after{  
+  
+content:"";  
+  
+position:fixed;  
+  
+inset:0;  
+  
+pointer-events:none;  
+  
+background:  
+  
+radial-gradient(circle at top,  
+rgba(199,162,92,.08),  
+transparent 45%),  
+  
+radial-gradient(circle at bottom,  
+rgba(255,255,255,.02),  
+transparent 60%);  
+  
+mix-blend-mode:screen;  
+  
+}  
+  
+@keyframes starsMove{  
+  
+from{  
+  
+transform:translateY(0);  
+  
+}  
+  
+to{  
+  
+transform:translateY(-320px);  
+  
+}  
+  
+}  
+  
+section{  
+  
+position:relative;  
+  
+padding:120px 8vw;  
+  
+}  
+  
+.container{  
+  
+width:100%;  
+  
+max-width:1300px;  
+  
+margin:auto;  
+  
+}  
+  
+nav{  
+  
+position:fixed;  
+  
+top:0;  
+  
+left:0;  
+  
+width:100%;  
+  
+z-index:999;  
+  
+padding:22px 8vw;  
+  
+display:flex;  
+  
+justify-content:space-between;  
+  
+align-items:center;  
+  
+backdrop-filter:blur(14px);  
+  
+background:rgba(0,0,0,.18);  
+  
+border-bottom:1px solid rgba(255,255,255,.05);  
+  
+transition:.6s;  
+  
+}  
+  
+.logo{  
+  
+font-family:"Cormorant Garamond",serif;  
+  
+font-size:28px;  
+  
+letter-spacing:10px;  
+  
+font-weight:600;  
+  
+}  
+  
+.logo span{  
+  
+color:var(--gold);  
+  
+}  
+  
+nav ul{  
+  
+display:flex;  
+  
+gap:40px;  
+  
+list-style:none;  
+  
+}  
+  
+nav a{  
+  
+text-decoration:none;  
+  
+color:#d9d9d9;  
+  
+font-size:13px;  
+  
+letter-spacing:3px;  
+  
+text-transform:uppercase;  
+  
+transition:.35s;  
+  
+}  
+  
+nav a:hover{  
+  
+color:var(--gold);  
+  
+}  
+  
+.hero{  
+  
+height:100vh;  
+  
+display:flex;  
+  
+align-items:center;  
+  
+justify-content:center;  
+  
+text-align:center;  
+  
+}  
+  
+.hero::before{  
+  
+content:"";  
+  
+position:absolute;  
+  
+width:900px;  
+  
+height:900px;  
+  
+background:radial-gradient(circle,  
+rgba(199,162,92,.12),  
+transparent 70%);  
+  
+filter:blur(50px);  
+  
+opacity:.6;  
+  
+}  
+  
+.hero-content{  
+  
+position:relative;  
+  
+z-index:2;  
+  
+max-width:900px;  
+  
+}  
+  
+.overline{  
+  
+letter-spacing:7px;  
+  
+text-transform:uppercase;  
+  
+font-size:12px;  
+  
+color:var(--gold);  
+  
+margin-bottom:26px;  
+  
+}  
+  
+.hero h1{  
+  
+font-family:"Cormorant Garamond",serif;  
+  
+font-size:clamp(70px,10vw,150px);  
+  
+font-weight:600;  
+  
+letter-spacing:18px;  
+  
+line-height:.95;  
+  
+margin-bottom:28px;  
+  
+}  
+  
+.hero p{  
+  
+max-width:650px;  
+  
+margin:auto;  
+  
+line-height:2;  
+  
+color:#bfbfbf;  
+  
+font-size:17px;  
+  
+}  
+  
+.hero-buttons{  
+  
+margin-top:50px;  
+  
+display:flex;  
+  
+justify-content:center;  
+  
+gap:20px;  
+  
+flex-wrap:wrap;  
+  
+}  
+  
+.btn{  
+  
+padding:17px 42px;  
+  
+border:1px solid var(--gold);  
+  
+color:var(--white);  
+  
+text-decoration:none;  
+  
+letter-spacing:3px;  
+  
+font-size:12px;  
+  
+text-transform:uppercase;  
+  
+transition:.45s;  
+  
+}  
+  
+.btn:hover{  
+  
+background:var(--gold);  
+  
+color:black;  
+  
+}  
+  
+.btn-secondary{  
+  
+border-color:rgba(255,255,255,.12);  
+  
+}  
+  
+.scroll-indicator{  
+  
+position:absolute;  
+  
+bottom:45px;  
+  
+left:50%;  
+  
+transform:translateX(-50%);  
+  
+font-size:11px;  
+  
+letter-spacing:4px;  
+  
+color:#777;  
+  
+text-transform:uppercase;  
+  
+animation:bounce 2.4s infinite;  
+  
+}  
+  
+@keyframes bounce{  
+  
+0%,100%{  
+  
+transform:translate(-50%,0);  
+  
+}  
+  
+50%{  
+  
+transform:translate(-50%,12px);  
+  
+}  
+  
+}  
+.about{  
+  
+display:grid;  
+  
+grid-template-columns:1fr 1fr;  
+  
+gap:80px;  
+  
+align-items:center;  
+  
+}  
+  
+.section-tag{  
+  
+font-size:12px;  
+  
+letter-spacing:6px;  
+  
+text-transform:uppercase;  
+  
+color:var(--gold);  
+  
+margin-bottom:20px;  
+  
+}  
+  
+.section-title{  
+  
+font-family:"Cormorant Garamond",serif;  
+  
+font-size:64px;  
+  
+line-height:1;  
+  
+margin-bottom:28px;  
+  
+}  
+  
+.section-text{  
+  
+font-size:16px;  
+  
+line-height:2;  
+  
+color:#b5b5b5;  
+  
+}  
+  
+.frame{  
+  
+height:620px;  
+  
+border:1px solid rgba(255,255,255,.08);  
+  
+background:  
+  
+linear-gradient(  
+  
+180deg,  
+  
+rgba(255,255,255,.03),  
+  
+transparent  
+  
+),  
+  
+radial-gradient(  
+  
+circle at center,  
+  
+rgba(199,162,92,.10),  
+  
+transparent 70%  
+  
+);  
+  
+position:relative;  
+  
+overflow:hidden;  
+  
+}  
+  
+.frame::before{  
+  
+content:"";  
+  
+position:absolute;  
+  
+width:420px;  
+  
+height:420px;  
+  
+border:1px solid rgba(199,162,92,.2);  
+  
+border-radius:50%;  
+  
+left:50%;  
+  
+top:50%;  
+  
+transform:translate(-50%,-50%);  
+  
+}  
+  
+.frame::after{  
+  
+content:"ORION";  
+  
+position:absolute;  
+  
+left:50%;  
+  
+top:50%;  
+  
+transform:translate(-50%,-50%);  
+  
+font-family:"Cormorant Garamond",serif;  
+  
+font-size:70px;  
+  
+letter-spacing:14px;  
+  
+color:rgba(255,255,255,.08);  
+  
+}  
+  
+.divider{  
+  
+width:100%;  
+  
+height:1px;  
+  
+background:var(--line);  
+  
+margin:120px 0;  
+  
+}  
+  
+.quote{  
+  
+text-align:center;  
+  
+max-width:900px;  
+  
+margin:auto;  
+  
+}  
+  
+.quote h2{  
+  
+font-family:"Cormorant Garamond",serif;  
+  
+font-size:58px;  
+  
+font-weight:500;  
+  
+line-height:1.25;  
+  
+margin-bottom:28px;  
+  
+}  
+  
+.quote p{  
+  
+letter-spacing:5px;  
+  
+text-transform:uppercase;  
+  
+font-size:11px;  
+  
+color:var(--gold);  
+  
+}  
+  
+.collection{  
+  
+display:grid;  
+  
+grid-template-columns:repeat(3,1fr);  
+  
+gap:40px;  
+  
+margin-top:80px;  
+  
+}  
+  
+.product{  
+  
+border-top:1px solid rgba(199,162,92,.3);  
+  
+padding-top:30px;  
+  
+transition:.5s;  
+  
+}  
+  
+.product:hover{  
+  
+transform:translateY(-8px);  
+  
+}  
+  
+.product h3{  
+  
+font-family:"Cormorant Garamond",serif;  
+  
+font-size:48px;  
+  
+margin-bottom:20px;  
+  
+letter-spacing:3px;  
+  
+}  
+  
+.product small{  
+  
+display:block;  
+  
+letter-spacing:4px;  
+  
+text-transform:uppercase;  
+  
+color:var(--gold);  
+  
+margin-bottom:18px;  
+  
+font-size:10px;  
+  
+}  
+  
+.product p{  
+  
+line-height:2;  
+  
+color:#b6b6b6;  
+  
+margin-bottom:28px;  
+  
+}  
+  
+.notes{  
+  
+display:flex;  
+  
+gap:10px;  
+  
+flex-wrap:wrap;  
+  
+}  
+  
+.note{  
+  
+border:1px solid rgba(255,255,255,.08);  
+  
+padding:10px 16px;  
+  
+font-size:11px;  
+  
+letter-spacing:2px;  
+  
+text-transform:uppercase;  
+  
+color:#d7d7d7;  
+  
+}  
+  
+@media(max-width:1000px){  
+  
+.about{  
+  
+grid-template-columns:1fr;  
+  
+}  
+  
+.collection{  
+  
+grid-template-columns:1fr;  
+  
+}  
+  
+.hero h1{  
+  
+letter-spacing:8px;  
+  
+}  
+  
+.section-title{  
+  
+font-size:48px;  
+  
+}  
+  
+nav ul{  
+  
+display:none;  
+  
+}  
+  
+.frame{  
+  
+height:420px;  
+  
+}  
+  
+}  
+  
+.fade{  
+  
+opacity:0;  
+  
+transform:translateY(60px);  
+  
+transition:1.3s;  
+  
+}  
+  
+.fade.show{  
+  
+opacity:1;  
+  
+transform:none;  
+  
+}  
+  
+</style>  </head>  <body>  <nav>  <div class="logo">  ORI<span>ON</span>
+
+</div>  <ul>  <li><a href="#about">About</a></li>  <li><a href="#collection">Collection</a></li>  <li><a href="#craft">Craft</a></li>  <li><a href="#contact">Contact</a></li>  </ul>  </nav>  <section class="hero">  <div class="hero-content fade">  <div class="overline">  COSMIC HANDCRAFTED SCENT
+
+</div>  <h1>  ORION
+
+</h1>  <p>  Crafted for those who seek more than fragrance.
+
+Every bottle is blended with patience, designed with intention,
+
+and inspired by the silent beauty of the universe.
+
+</p>  <div class="hero-buttons">  <a href="#about" class="btn">  Explore
+
+</a>  <a href="#collection" class="btn btn-secondary">  The Collection
+
+</a>  </div>  </div>  <div class="scroll-indicator">  Scroll
+
+</div>  </section>  
+<section id="about">  <div class="container about">  <div class="fade">  <div class="section-tag">  OUR PHILOSOPHY
+
+</div>  <h2 class="section-title">  Not Just<br>
+
+A Fragrance.
+
+</h2>  <p class="section-text">  ORION was created from a simple belief—
+
+luxury should be experienced,
+
+not defined by price.
+
+Every fragrance is blended in
+
+small batches using carefully selected oils,
+
+allowing every bottle to carry its own character.
+
+</p>  <br>  <p class="section-text">  Inspired by the endless beauty of the night sky,
+
+our collections are designed to become
+
+personal signatures rather than temporary trends.
+
+We believe memories deserve
+
+their own scent.
+
+</p>  </div>  <div class="frame fade">  </div>  </div>  </section>  <div class="container">  <div class="divider"></div>  </div>  <section>  <div class="container quote fade">  <h2>  "We don't create perfumes
+
+to impress everyone.
+
+We create fragrances
+
+that stay with someone."
+
+</h2>  <p>  ORION • SINCE 2026
+
+</p>  </div>  </section>  <div class="container">  <div class="divider"></div>  </div>  <section id="collection">  <div class="container">  <div class="section-tag fade">  THE COLLECTION
+
+</div>  <h2 class="section-title fade">  Three Personalities.
+
+One Universe.
+
+</h2>  <div class="collection">  <div class="product fade">  <small>  SIGNATURE I
+
+</small>  <h3>  ECLIPSE
+
+</h3>  <p>  Dark.
+
+Elegant.
+
+Confident.
+
+Built around rich woods,
+
+warm amber,
+
+and a subtle floral heart.
+
+A fragrance that quietly
+
+commands attention.
+
+</p>  <div class="notes">  <div class="note">  Rose
+
+</div>  <div class="note">  Amber
+
+</div>  <div class="note">  Woods
+
+</div>  </div>  </div>  <div class="product fade">  <small>  SIGNATURE II
+
+</small>  <h3>  BREEZE
+
+</h3>  <p>  Fresh.
+
+Clean.
+
+Weightless.
+
+Bright citrus meets marine accords
+
+before settling into soft musk.
+
+Designed for calm mornings
+
+and effortless confidence.
+
+</p>  <div class="notes">  <div class="note">  Marine
+
+</div>  <div class="note">  Citrus
+
+</div>  <div class="note">  Musk
+
+</div>  </div>  </div>  <div class="product fade">  <small>  SIGNATURE III
+
+</small>  <h3>  HORIZON
+
+</h3>  <p>  Warm.
+
+Comforting.
+
+Addictive.
+
+Creamy vanilla layered with tonka
+
+and smooth amber,
+
+creating a scent that feels
+
+both familiar and unforgettable.
+
+</p>  <div class="notes">  <div class="note">  Vanilla
+
+</div>  <div class="note">  Tonka
+
+</div>  <div class="note">  Amber
+
+</div>  </div>  </div>  </div>  </div>  </section>  <div class="container">  <div class="divider"></div>  </div>  
+<section id="craft">  <div class="container">  <div class="section-tag fade">  CRAFTSMANSHIP
+
+</div>  <h2 class="section-title fade">  Designed Slowly.<br>
+
+Made Intentionally.
+
+</h2>  <div class="about">  <div class="fade">  <p class="section-text">  Luxury is rarely rushed.
+
+Each ORION fragrance begins with carefully selected fragrance oils before being blended by hand in small batches. The blend is then left to mature through maceration, allowing every note to develop naturally before bottling.
+
+</p>  <br>  <p class="section-text">  From the formulation to the final label, every detail is treated as part of the experience—not simply the product.
+
+</p>  </div>  <div class="fade">  <div class="notes">  <div class="note">Premium Oils</div>  <div class="note">Hand Blended</div>  <div class="note">Patiently Macerated</div>  <div class="note">Small Batch</div>  <div class="note">Quality Checked</div>  <div class="note">Packed Carefully</div>  </div>  </div>  </div>  </div>  </section>  <div class="container">  <div class="divider"></div>  </div>  <section>  <div class="container">  <div class="section-tag fade">  OUR PROCESS
+
+</div>  <h2 class="section-title fade">  From Oil To Memory.
+
+</h2>  <div class="collection">  <div class="product fade">  <small>01</small>
+
+<h3>Select</h3>  <p>  Every fragrance starts with carefully chosen oils that define the personality of each collection.
+
+</p>  </div>  <div class="product fade">  <small>02</small>
+
+<h3>Blend</h3>  <p>  Each formula is mixed by hand in measured proportions to preserve consistency and balance.
+
+</p>  </div>  <div class="product fade">  <small>03</small>
+
+<h3>Mature</h3>  <p>  The fragrance rests through maceration before bottling, producing a smoother and richer scent.
+
+</p>  </div>  </div>  </div>  </section>  <div class="container">  <div class="divider"></div>  </div>  <section id="contact">  <div class="container quote fade">  <h2>  Luxury isn't loud.
+
+It simply refuses
+
+to be forgotten.
+
+</h2>  <p>  CRAFTED IN INDONESIA
+
+</p>  <div class="hero-buttons" style="margin-top:50px">  <a href="#" class="btn">  DISCOVER ORION
+
+</a>  </div>  </div>  </section>  
+<footer id="footer">  <div class="container">  <div style="text-align:center;padding:80px 0 40px;">  <div class="logo"  
+style="  
+justify-content:center;  
+display:flex;  
+margin-bottom:30px;  
+font-size:42px;  
+">  ORI<span>ON</span>
+
+</div>  <p  
+style="  
+max-width:650px;  
+margin:auto;  
+line-height:2;  
+color:#9e9e9e;  
+">  Cosmic Handcrafted Scent.
+
+Small batch fragrances designed with patience,
+crafted with intention,
+and inspired by the endless beauty of the universe.
+
+</p>  <div  
+style="  
+margin-top:50px;  
+display:flex;  
+justify-content:center;  
+gap:50px;  
+flex-wrap:wrap;  
+">  <a href="#about" class="btn-secondary btn">  About
+
+</a>  <a href="#collection" class="btn-secondary btn">  Collection
+
+</a>  <a href="#craft" class="btn-secondary btn">  Craftsmanship
+
+</a>  </div>  <div  
+style="  
+margin-top:70px;  
+font-size:12px;  
+letter-spacing:4px;  
+text-transform:uppercase;  
+color:#666;  
+">  Crafted in Indonesia
+
+•
+
+ORION © 2026
+
+</div>  </div>  </div>  </footer>  <script>  
+  
+const observer = new IntersectionObserver(  
+  
+(entries)=>{  
+  
+entries.forEach(entry=>{  
+  
+if(entry.isIntersecting){  
+  
+entry.target.classList.add("show");  
+  
+}  
+  
+});  
+  
+},  
+  
+{  
+  
+threshold:.15  
+  
+}  
+  
+);  
+  
+document  
+  
+.querySelectorAll(".fade")  
+  
+.forEach(el=>observer.observe(el));  
+  
+const navbar=document.querySelector("nav");  
+  
+window.addEventListener(  
+  
+"scroll",  
+  
+()=>{  
+  
+if(window.scrollY>50){  
+  
+navbar.style.background="rgba(0,0,0,.55)";  
+  
+navbar.style.borderBottom="1px solid rgba(255,255,255,.08)";  
+  
+navbar.style.padding="18px 8vw";  
+  
+}else{  
+  
+navbar.style.background="rgba(0,0,0,.18)";  
+  
+navbar.style.borderBottom="1px solid rgba(255,255,255,.05)";  
+  
+navbar.style.padding="22px 8vw";  
+  
+}  
+  
+}  
+  
+);  
+  
+const hero=document.querySelector(".hero");  
+  
+document.addEventListener(  
+  
+"mousemove",  
+  
+e=>{  
+  
+const x=(e.clientX/window.innerWidth-.5)*20;  
+  
+const y=(e.clientY/window.innerHeight-.5)*20;  
+  
+hero.style.transform=  
+  
+`translate(${x}px,${y}px)`;  
+  
+}  
+  
+);  
+  
+const stars=document.createElement("div");  
+  
+stars.style.position="fixed";  
+  
+stars.style.inset="0";  
+  
+stars.style.pointerEvents="none";  
+  
+stars.style.zIndex="-1";  
+  
+document.body.appendChild(stars);  
+  
+for(let i=0;i<80;i++){  
+  
+const s=document.createElement("span");  
+  
+const size=Math.random()*2+1;  
+  
+s.style.position="absolute";  
+  
+s.style.width=size+"px";  
+  
+s.style.height=size+"px";  
+  
+s.style.background="white";  
+  
+s.style.opacity=Math.random()*.35;  
+  
+s.style.borderRadius="50%";  
+  
+s.style.left=Math.random()*100+"%";  
+  
+s.style.top=Math.random()*100+"%";  
+  
+s.style.animation=  
+  
+`twinkle ${3+Math.random()*5}s infinite ease-in-out`;  
+  
+stars.appendChild(s);  
+  
+}  
+  
+const style=document.createElement("style");  
+  
+style.innerHTML=`  
+  
+@keyframes twinkle{  
+  
+0%,100%{  
+  
+opacity:.08;  
+  
+transform:scale(1);  
+  
+}  
+  
+50%{  
+  
+opacity:.45;  
+  
+transform:scale(1.8);  
+  
+}  
+  
+}  
+  
+`;  
+  
+document.head.appendChild(style);  
+  
+```  
+document  
+  
+.querySelectorAll('a[href^="#"]')  
+  
+.forEach(anchor=>{  
+  
+anchor.addEventListener("click",function(e){  
+  
+e.preventDefault();  
+  
+const target=document.querySelector(  
+  
+this.getAttribute("href")  
+  
+);  
+  
+if(target){  
+  
+target.scrollIntoView({  
+  
+behavior:"smooth",  
+  
+block:"start"  
+  
+});  
+  
+}  
+  
+});  
+  
+});  
+  
+window.addEventListener("load",()=>{  
+  
+document.body.animate(  
+  
+[  
+  
+{  
+  
+opacity:0,  
+  
+filter:"blur(12px)"  
+  
+},  
+  
+{  
+  
+opacity:1,  
+  
+filter:"blur(0px)"  
+  
+}  
+  
+],  
+  
+{  
+  
+duration:1200,  
+  
+easing:"ease"  
+  
+}  
+  
+);  
+  
+});  
+  
+window.addEventListener("scroll",()=>{  
+  
+const value=window.scrollY*.15;  
+  
+document.body.style.backgroundPosition=  
+  
+`center ${value}px`;  
+  
+});  
+  
+</script>  </body>  </html>  
