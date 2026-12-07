@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171411">
+  <title>ORION Parfumerie — Find Your Everyday Signature</title>
+  <meta name="description" content="ORION Parfumerie. Fragrance for the moments that become memories. Discover your everyday signature.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#171411;--paper:#f4eee2;--cream:#e9deca;--gold:#b69a68;--gold2:#d6c29b;--green:#758568;--muted:#a79b89;--line:rgba(214,194,155,.24);--serif:"Cormorant Garamond",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-weight:300}a{color:inherit;text-decoration:none}button{font:inherit}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:auto}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2)}.serif{font-family:var(--serif);font-weight:400}.gold{color:var(--gold2)}
+    header{position:fixed;z-index:20;inset:0 0 auto;background:linear-gradient(#171411ee,#171411aa,transparent);backdrop-filter:blur(8px)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{font:600 25px var(--serif);letter-spacing:.16em}.brand small{display:block;text-align:center;font:9px var(--sans);letter-spacing:.35em;color:var(--gold2);margin-top:-2px}.links{display:flex;gap:30px;align-items:center}.links a{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#d8cdbb;transition:.2s}.links a:hover{color:white}.nav-cta,.btn{border:1px solid var(--gold);padding:13px 19px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;background:transparent;color:var(--paper);display:inline-flex;gap:16px;align-items:center;cursor:pointer;transition:.25s}.nav-cta:hover,.btn:hover{background:var(--gold);color:var(--ink)}
+    .hero{min-height:760px;display:grid;align-items:center;position:relative;overflow:hidden;padding:150px 0 100px;background:radial-gradient(ellipse at 78% 43%,#6b5b3b44,transparent 32%),radial-gradient(ellipse at 16% 80%,#53614935,transparent 30%),linear-gradient(115deg,#171411,#211d18 60%,#151612)}.hero:before{content:"";position:absolute;width:560px;height:560px;border:1px solid #c4a87522;border-radius:50%;right:-130px;top:110px;box-shadow:0 0 0 45px #c4a87508,0 0 0 100px #c4a87506}.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(#e6d4ad66 .7px,transparent .8px);background-size:39px 39px;opacity:.13;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;position:relative;z-index:1}.hero h1{font:500 clamp(76px,11vw,150px)/.78 var(--serif);letter-spacing:-.055em;margin:28px 0}.hero h1 span{display:block;color:var(--gold2);font-style:italic;margin-left:12%}.hero-copy{max-width:430px;color:#c8bdac;font-size:14px;line-height:1.9;margin:30px 0 34px}.hero-note{font:italic 21px var(--serif);color:var(--gold2);margin-top:45px}.hero-art{height:440px;position:relative;display:grid;place-items:center}.halo{position:absolute;width:340px;height:340px;border:1px solid #c4a87566;border-radius:50%;box-shadow:0 0 80px #b69a6822,inset 0 0 80px #b69a6811}.halo:before,.halo:after{content:"";position:absolute;border:1px solid #c4a87533;border-radius:50%;inset:28px}.halo:after{inset:-28px;border-style:dashed;opacity:.5}.star{position:absolute;color:var(--gold2);font-size:22px}.star.one{top:30px;right:22%}.star.two{bottom:40px;left:13%}.art-word{font:500 clamp(48px,7vw,88px)/.9 var(--serif);letter-spacing:.08em;text-align:center;color:#e9dec9;text-shadow:0 0 45px #c7a66c55}.art-word small{display:block;font:10px var(--sans);letter-spacing:.4em;color:var(--gold2);margin-top:18px}.art-caption{position:absolute;bottom:5px;right:0;font-size:9px;letter-spacing:.2em;color:#a89a83;text-transform:uppercase}
+    section{padding:110px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:55px}.section-head h2{font:500 clamp(48px,7vw,82px)/.9 var(--serif);margin:14px 0 0}.section-head p{max-width:350px;color:#b9ae9d;font-size:13px;line-height:1.8;margin:0}.story{background:var(--paper);color:var(--ink)}.story .eyebrow{color:#8e744a}.story-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:12%;align-items:start}.story-title{font:500 clamp(56px,8vw,100px)/.83 var(--serif);letter-spacing:-.04em;margin:0}.story-title em{color:#94784d}.story-text{font:400 20px/1.55 var(--serif);max-width:590px}.story-text p{margin:0 0 22px}.story-text .small{font:12px/2 var(--sans);color:#665d50;max-width:520px;margin-top:30px}
+    .collection{background:linear-gradient(180deg,#1b1915,#171411)}.collection-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.scent{border:1px solid var(--line);padding:30px 28px 28px;min-height:330px;position:relative;overflow:hidden;background:linear-gradient(145deg,#ffffff08,transparent 65%);transition:.3s}.scent:hover{transform:translateY(-5px);border-color:#b69a6877}.scent:before{content:"";position:absolute;width:210px;height:210px;border-radius:50%;right:-80px;top:40px;background:var(--glow);filter:blur(65px);opacity:.22}.scent>*{position:relative}.scent .number{font-size:10px;letter-spacing:.2em;color:var(--gold2)}.scent h3{font:500 48px var(--serif);margin:38px 0 2px}.scent .mood{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}.scent p{font-size:13px;line-height:1.8;color:#b9ae9d;max-width:260px;margin:24px 0}.scent a{font-size:10px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:7px}.aurora{--glow:#8d9b6a}.eclipse{--glow:#a45d54}.breeze{--glow:#8b9caa}
+    .featured{background:#e9deca;color:var(--ink)}.featured .eyebrow{color:#8e744a}.featured-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.feature-orb{min-height:370px;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#c7b58e 0,#a18b65 20%,#62563f 48%,#302b23 72%);overflow:hidden}.feature-orb:before{content:"";position:absolute;width:280px;height:280px;border:1px solid #f1e7d3aa;border-radius:50%;box-shadow:0 0 0 35px #f1e7d322,0 0 0 75px #f1e7d311}.feature-orb span{font:italic 76px var(--serif);color:#f7eddb;position:relative;text-shadow:0 4px 30px #17141188}.feature-copy h2{font:500 clamp(58px,8vw,94px)/.85 var(--serif);margin:18px 0}.feature-copy p{font-size:14px;line-height:1.9;color:#61594d;max-width:430px}.feature-copy .btn{color:var(--ink);margin-top:18px}.feature-copy .btn:hover{color:white}
+    .finder{background:#202019;position:relative}.finder-panel{border:1px solid var(--line);padding:clamp(28px,6vw,70px);background:radial-gradient(ellipse at 90% 10%,#87916b22,transparent 40%),#191813}.finder h2{font:500 clamp(48px,7vw,78px)/.9 var(--serif);margin:14px 0 18px}.finder-intro{color:#b9ae9d;font-size:13px;line-height:1.8;max-width:540px}.question{margin:36px 0 0}.question label{display:block;font:500 24px var(--serif);margin-bottom:17px}.choices{display:flex;flex-wrap:wrap;gap:10px}.choice{border:1px solid #8c7a5b88;padding:12px 17px;background:transparent;color:#e9deca;font-size:11px;letter-spacing:.08em;cursor:pointer}.choice[aria-pressed="true"],.choice:hover{background:var(--gold2);color:var(--ink);border-color:var(--gold2)}.finder-actions{display:flex;gap:14px;align-items:center;margin-top:34px;flex-wrap:wrap}.result{margin-top:28px;padding:22px;border-left:2px solid var(--gold);background:#ffffff08;color:#d8cdbb;font-size:13px;line-height:1.8;display:none}.result.show{display:block}.result strong{font:500 26px var(--serif);color:var(--gold2);display:block}
+    .contact{background:var(--paper);color:var(--ink);text-align:center}.contact .eyebrow{color:#8e744a}.contact h2{font:500 clamp(54px,9vw,104px)/.85 var(--serif);margin:22px 0}.contact p{max-width:500px;margin:0 auto 30px;color:#665d50;font-size:13px;line-height:1.9}.contact .btn{color:var(--ink)}.contact .btn:hover{color:white}
+    .thankyou{background:#171411;padding:75px 0}.thankyou-head{text-align:center;margin-bottom:30px}.thankyou-head h2{font:500 46px var(--serif);margin:10px 0}.thankyou-head p{font-size:12px;color:#b9ae9d;line-height:1.8}.thankyou-frame{max-width:650px;margin:auto;border:1px solid var(--line);padding:12px;background:#f4eee2}.thankyou-frame img{display:block;width:100%;height:auto}.thankyou-caption{text-align:center;color:#b9ae9d;font-size:10px;letter-spacing:.12em;margin-top:16px}
+    footer{border-top:1px solid var(--line);padding:30px 0;color:#a99e8d;font-size:10px;letter-spacing:.12em}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{font:500 22px var(--serif);letter-spacing:.16em;color:var(--paper)}
+    @media(max-width:760px){.wrap{width:min(100% - 34px,560px)}.nav{height:68px}.links{gap:14px}.links a{font-size:8px}.links a:nth-child(2),.links a:nth-child(3){display:none}.nav-cta{padding:10px 12px;font-size:8px}.hero{min-height:auto;padding:130px 0 65px}.hero-grid,.story-grid,.featured-grid{grid-template-columns:1fr;gap:35px}.hero h1{font-size:clamp(78px,19vw,120px)}.hero-art{height:310px}.halo{width:250px;height:250px}.section-head{display:block}.section-head p{margin-top:22px}.collection-grid{grid-template-columns:1fr}.scent{min-height:270px}.feature-orb{min-height:290px}.story-text{font-size:18px}section{padding:78px 0}.thankyou{padding:55px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">ORION<small>PARFUMERIE</small></a>
+  <nav class="links" aria-label="Main navigation"><a href="#story">Our story</a><a href="#scents">The scents</a><a href="#finder">Scent finder</a></nav>
+  <a class="nav-cta" href="#finder">Find your scent <span>↗</span></a>
+</div></header>
+
+<main>
+  <section class="hero" id="home"><div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">A fragrance for the everyday</div>
+      <h1 class="serif">Live life <span>golden.</span></h1>
+      <p class="hero-copy">Some moments pass. Others stay with us. ORION is a fragrance house built around the small, meaningful moments that make an ordinary day feel like your own.</p>
+      <a class="btn" href="#scents">Explore the collection <span>↗</span></a>
+      <div class="hero-note">“Make the everyday memorable.”</div>
+    </div>
+    <div class="hero-art" aria-label="Abstract ORION celestial brand artwork">
+      <div class="halo"></div><span class="star one">✳</span><span class="star two">✦</span>
+      <div class="art-word">ORION<small>SCENT · MEMORY · MOMENT</small></div>
+      <div class="art-caption">The art of everyday fragrance</div>
+    </div>
+  </div></section>
+
+  <section class="story" id="story"><div class="wrap story-grid">
+    <div><div class="eyebrow">01 — The story</div><h2 class="story-title">Made for<br><em>your</em><br>moments.</h2></div>
+    <div class="story-text">
+      <p>ORION began with a simple thought: fragrance should be more than something you wear. It should become part of the moments you remember.</p>
+      <p>Not reserved for a special occasion. Not made to stay on a shelf. Made to move with you through ordinary days, unexpected plans, and everything in between.</p>
+      <p>We believe luxury is not always loud. Sometimes it is the quiet confidence of finding a scent that feels unmistakably yours.</p>
+      <div class="small">ORION PARFUMERIE — A considered approach to fragrance, designed for everyday expression.</div>
+    </div>
+  </div></section>
+
+  <section class="collection" id="scents"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">02 — The collection</div><h2 class="serif">Find your atmosphere.</h2></div><p>Three distinct directions. Each one designed to complement a different side of your day. Discover the character that feels closest to you.</p></div>
+    <div class="collection-grid">
+      <article class="scent aurora"><div class="number">01 / THE FRUITY SIDE</div><h3>Aurora</h3><div class="mood">Grape · Fruity · Sweet</div><p>A bright, playful character with a sweet fruity impression. Made for easygoing days and a little extra expression.</p><a href="#finder" data-pick="Aurora">Discover Aurora ↗</a></article>
+      <article class="scent eclipse"><div class="number">02 / THE DEEP SIDE</div><h3>Eclipse</h3><div class="mood">Warm · Woody · Elegant</div><p>A deeper, more composed direction. Warm woods and a soft floral character create a confident everyday presence.</p><a href="#finder" data-pick="Eclipse">Discover Eclipse ↗</a></article>
+      <article class="scent breeze"><div class="number">03 / THE FRESH SIDE</div><h3>Breeze</h3><div class="mood">Fresh · Clean · Easy</div><p>A clean, refreshing direction for a lighter feel. Simple to reach for, especially when the day is just beginning.</p><a href="#finder" data-pick="Breeze">Discover Breeze ↗</a></article>
+    </div>
+  </div></section>
+
+  <section class="featured"><div class="wrap featured-grid">
+    <div class="feature-orb" aria-label="Abstract Aurora colour artwork"><span>Aurora</span></div>
+    <div class="feature-copy"><div class="eyebrow">03 — In focus</div><h2>Meet<br><i>Aurora.</i></h2><p>Fruity, sweet, and made for daily wear. Aurora brings a bright grape-inspired character into your everyday rotation. A scent for the days you want to feel a little more like yourself.</p><a class="btn" href="#finder" data-pick="Aurora">Is Aurora your match? <span>↗</span></a></div>
+  </div></section>
+
+  <section class="finder" id="finder"><div class="wrap"><div class="finder-panel">
+    <div class="eyebrow">04 — ORION Scent Finder</div><h2>Which one feels<br><i>like you?</i></h2>
+    <p class="finder-intro">A few quick choices can help us understand the fragrance direction you are looking for. This is a starting point—not a strict rule. You can share your answers with ORION for a personal recommendation.</p>
+    <div class="question"><label>01. What kind of scent are you drawn to?</label><div class="choices" data-group="family"><button class="choice" aria-pressed="false">Fruity & sweet</button><button class="choice" aria-pressed="false">Fresh & clean</button><button class="choice" aria-pressed="false">Warm & woody</button><button class="choice" aria-pressed="false">Not sure yet</button></div></div>
+    <div class="question"><label>02. When will you wear it most?</label><div class="choices" data-group="occasion"><button class="choice" aria-pressed="false">Everyday</button><button class="choice" aria-pressed="false">Going out</button><button class="choice" aria-pressed="false">Both</button></div></div>
+    <div class="question"><label>03. What kind of impression do you prefer?</label><div class="choices" data-group="impression"><button class="choice" aria-pressed="false">Light & easy</button><button class="choice" aria-pressed="false">Sweet & expressive</button><button class="choice" aria-pressed="false">Deep & composed</button></div></div>
+    <div class="finder-actions"><button class="btn" id="findBtn">Find my direction <span>↗</span></button><button class="btn" id="resetBtn" type="button">Reset</button></div>
+    <div class="result" id="result" aria-live="polite"></div>
+  </div></div></section>
+
+  <section class="contact" id="contact"><div class="wrap">
+    <div class="eyebrow">05 — A conversation with ORION</div><h2>Let's find<br><i>your scent.</i></h2>
+    <p>Still deciding? Tell us what you like, what you usually wear, and the kind of feeling you want from a fragrance. We’ll help you find a direction.</p>
+    <a class="btn" id="waLink" href="https://wa.me/" target="_blank" rel="noopener">Talk to ORION on WhatsApp <span>↗</span></a>
+  </div></section>
+
+  <section class="thankyou" id="thankyou"><div class="wrap">
+    <div class="thankyou-head"><div class="eyebrow">06 — A little note from us</div><h2>Thank you for choosing ORION.</h2><p>Your experience matters. We appreciate every order, every message, and every moment you share with us.</p></div>
+    <div class="thankyou-frame"><img src="thank-you-card.jpg" alt="ORION Parfumerie thank-you card" loading="lazy"></div>
+    <div class="thankyou-caption">THE ORION THANK-YOU CARD</div>
+  </div></section>
+</main>
+<footer><div class="wrap footer-row"><div class="footer-brand">ORION PARFUMERIE</div><div>FRAGRANCE FOR THE EVERYDAY</div><div>© <span id="year"></span> ORION. ALL RIGHTS RESERVED.</div></div></footer>
+
+<script>
+  const selections = {family:"",occasion:"",impression:""};
+  document.querySelectorAll(".choices").forEach(group=>{
+    group.querySelectorAll(".choice").forEach(button=>{
+      button.addEventListener("click",()=>{
+        group.querySelectorAll(".choice").forEach(b=>b.setAttribute("aria-pressed","false"));
+        button.setAttribute("aria-pressed","true");
+        selections[group.dataset.group]=button.textContent.trim();
+      });
+    });
+  });
+  const result=document.getElementById("result");
+  function recommend(){
+    const f=selections.family, i=selections.impression;
+    let scent="Aurora", why="Your answers suggest a bright, fruity and sweet direction that can work well for everyday expression.";
+    if(f==="Fresh & clean"||i==="Light & easy"){scent="Breeze";why="Your answers point toward a fresh, clean and easygoing fragrance direction."}
+    if(f==="Warm & woody"||i==="Deep & composed"){scent="Eclipse";why="Your answers point toward a warmer, deeper and more composed fragrance direction."}
+    if(f==="Not sure yet"&&!i){scent="Aurora";why="Aurora is a friendly starting point if you are still exploring what you like."}
+    result.innerHTML="<strong>Your starting point: "+scent+"</strong>"+why+"<br>You can send your answers to ORION and ask for a more personal recommendation.";
+    result.classList.add("show");
+    updateWhatsApp(scent);
+  }
+  function updateWhatsApp(scent){
+    const text="Hi ORION! I'd like help finding my fragrance.\\nScent preference: "+(selections.family||"Not sure")+
+      "\\nOccasion: "+(selections.occasion||"Not specified")+"\\nImpression: "+(selections.impression||"Not specified")+
+      "\\nSuggested starting point: "+(scent||"Please recommend one");
+    document.getElementById("waLink").href="https://wa.me/?text="+encodeURIComponent(text);
+  }
+  document.getElementById("findBtn").addEventListener("click",recommend);
+  document.getElementById("resetBtn").addEventListener("click",()=>{
+    Object.keys(selections).forEach(k=>selections[k]="");
+    document.querySelectorAll(".choice").forEach(b=>b.setAttribute("aria-pressed","false"));
+    result.classList.remove("show");result.textContent="";
+    document.getElementById("waLink").href="https://wa.me/";
+  });
+  document.querySelectorAll("[data-pick]").forEach(link=>link.addEventListener("click",()=>{
+    const pick=link.dataset.pick;
+    const map={Aurora:["Fruity & sweet","Everyday","Sweet & expressive"],Eclipse:["Warm & woody","Going out","Deep & composed"],Breeze:["Fresh & clean","Everyday","Light & easy"]};
+    ["family","occasion","impression"].forEach((key,index)=>{
+      selections[key]=map[pick][index];
+      const group=document.querySelector('[data-group="'+key+'"]');
+      group.querySelectorAll(".choice").forEach(b=>b.setAttribute("aria-pressed",String(b.textContent.trim()===selections[key])));
+    });
+    recommend();
+  }));
+  document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
